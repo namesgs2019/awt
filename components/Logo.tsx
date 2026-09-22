@@ -10,8 +10,8 @@ export function Logo() {
         <img src={assetPath("/images/logo.png")} alt="AWT" />
       </span>
       <span className="brand-copy">
-        <strong>Advanced Water Technology</strong>
-        <small>ECM Water Solutions</small>
+        <strong>AWT</strong>
+        <small>Advanced Water Technology</small>
       </span>
     </Link>
   );

@@ -10,10 +10,6 @@ export function Footer() {
       <div>
         <Logo />
         <p>Advanced water purification technologies based on Electro-coagulation and Ceramic Membrane systems.</p>
-        <p>
-          AWT (Advanced Water Technology) supports water reuse, industrial water treatment, and global cooperation
-          contexts including Vietnam, Phu Tho Province, and MOU-based project development.
-        </p>
       </div>
       <div className="footer-links">
         {navItems.map((item) => (
