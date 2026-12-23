@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { getInsightSummary } from "@/data/insightSummaries";
+import { latestUpdate } from "@/lib/insightArticles";
 import type { NormalizedBloggerPost } from "@/types/blogger";
 
 const SITE_URL = "https://adwatertech.com";
@@ -54,7 +55,7 @@ export function buildInsightMetadata(post: NormalizedBloggerPost, section: Insig
       url,
       images,
       publishedTime: post.published || undefined,
-      modifiedTime: post.updated || undefined
+      modifiedTime: latestUpdate(post.displayTitle, post.updated) || undefined
     },
     twitter: { card: "summary_large_image", title, description, images }
   };
@@ -74,7 +75,7 @@ export function buildInsightJsonLd(post: NormalizedBloggerPost, section: Insight
     mainEntityOfPage: url,
     image: post.thumbnail || undefined,
     datePublished: post.published || undefined,
-    dateModified: post.updated || post.published || undefined,
+    dateModified: latestUpdate(post.displayTitle, post.updated || post.published) || undefined,
     keywords: seo?.keywords.join(", "),
     author: seo?.author ? { "@type": "Person", name: seo.author } : organization,
     publisher: seo?.personalView ? undefined : organization

@@ -1184,6 +1184,55 @@ h1 {
   overflow-wrap: anywhere;
 }
 
+.insight-article {
+  margin-top: 34px;
+}
+
+.insight-article h2 {
+  font-size: 25px;
+}
+
+.insight-article li {
+  margin-bottom: 6px;
+}
+
+.insight-article-table {
+  overflow-x: auto;
+  margin: 0 0 22px;
+}
+
+.insight-article table {
+  width: 100%;
+  min-width: 0;
+  border-collapse: collapse;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.insight-article th,
+.insight-article td {
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+
+.insight-article th {
+  border-bottom-color: var(--ink);
+  color: var(--ink);
+}
+
+@media (max-width: 600px) {
+  .insight-article table {
+    font-size: 14px;
+  }
+
+  .insight-article th,
+  .insight-article td {
+    padding: 8px;
+  }
+}
+
 .related-solutions {
   margin-top: 34px;
   padding: 24px;

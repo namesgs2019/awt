@@ -5,6 +5,7 @@ import { RelatedSolutions } from "@/components/RelatedSolutions";
 import { ShareMenu } from "@/components/ShareMenu";
 import { getInsightSummary } from "@/data/insightSummaries";
 import { formatBloggerDate, getBloggerResourceBySlug, getBloggerResourcePosts, RESOURCES_FALLBACK_MESSAGE } from "@/lib/blogger";
+import { getInsightArticle } from "@/lib/insightArticles";
 import { addImageAlt, buildInsightJsonLd, buildInsightMetadata } from "@/lib/insightSeo";
 
 type ResourceDetailPageProps = {
@@ -67,6 +68,7 @@ export default async function ResourceDetailPage({ params }: ResourceDetailPageP
   }
 
   const summary = getInsightSummary(post.displayTitle)?.summary;
+  const article = getInsightArticle(post.displayTitle);
 
   return (
     <>
@@ -98,6 +100,10 @@ export default async function ResourceDetailPage({ params }: ResourceDetailPageP
             className="blogger-content"
             dangerouslySetInnerHTML={{ __html: addImageAlt(post.content, post.displayTitle) }}
           />
+
+          {article ? (
+            <div className="blogger-content insight-article" dangerouslySetInnerHTML={{ __html: article.html }} />
+          ) : null}
 
           {post.downloadLinks.length > 0 ? (
             <div className="resource-downloads">

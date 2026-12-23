@@ -1,11 +1,12 @@
 import type { MetadataRoute } from "next";
 import { getBloggerNewsPosts, getBloggerPosts, getBloggerResourcePosts } from "@/lib/blogger";
+import { latestUpdate } from "@/lib/insightArticles";
 import type { NormalizedBloggerPost } from "@/types/blogger";
 
 const INSIGHTS_URL = "https://adwatertech.com/insights";
 
 function lastModified(post: NormalizedBloggerPost) {
-  return post.updated || post.published || undefined;
+  return latestUpdate(post.displayTitle, post.updated || post.published) || undefined;
 }
 
 function newestDate(posts: NormalizedBloggerPost[]) {
