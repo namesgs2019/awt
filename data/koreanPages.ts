@@ -29,9 +29,9 @@ export const koreanPages: Record<KoreanPageKey, KoreanPageData> = {
     key: "home",
     path: "/ko/",
     englishPath: "/",
-    title: "AWT ECM 기반 수처리 및 물재이용 기술",
+    title: "AWT 어드밴스드 워터 테크놀로지 | 수처리·물재이용 기술",
     description:
-      "AWT(어드밴스드 워터 테크놀로지)는 전기응집과 세라믹 멤브레인을 결합한 ECM 기반 수처리 기술로 산업용수, 공업용수, 산업폐수, 물재이용, 담수화 전처리, 수영장 및 스파 물정화 분야를 지원합니다.",
+      "AWT(어드밴스드 워터 테크놀로지)는 전기응집과 세라믹 멤브레인을 결합한 ECM 기반 수처리 기술로 산업용수, 공업용수, 산업폐수, 물재이용, 담수화 전처리, ELYSIAN Pool & Spa(엘리시안 수영장·스파) 물정화 분야를 지원합니다.",
     eyebrow: "AWT Korean Overview",
     h1: "AWT ECM 기반 첨단 수처리 및 물재이용 기술",
     intro:
@@ -111,7 +111,7 @@ export const koreanPages: Record<KoreanPageKey, KoreanPageData> = {
     englishPath: "/solutions/",
     title: "AWT 수처리 솔루션 | ECM 기술",
     description:
-      "AWT는 상수처리, 하수처리, 산업폐수, 산업용수 재이용, 담수화 전처리, 수영장 및 스파 물정화 분야의 ECM 수처리 솔루션을 제공합니다.",
+      "AWT는 상수처리, 하수처리, 산업폐수, 산업용수 재이용, 담수화 전처리, ELYSIAN Pool & Spa 물정화 분야의 ECM 수처리 솔루션을 제공합니다.",
     eyebrow: "Solutions",
     h1: "AWT 수처리 솔루션",
     intro:
@@ -190,9 +190,9 @@ export const koreanPages: Record<KoreanPageKey, KoreanPageData> = {
     key: "poolSpa",
     path: "/ko/solutions/pool-spa/",
     englishPath: "/solutions/pool-spa/",
-    title: "Elysian 수영장 및 스파 물정화 | AWT",
+    title: "ELYSIAN Pool & Spa 엘리시안 수영장·스파 물정화 | AWT",
     description:
-      "Elysian Pool & Spa는 개인 수영장, 실내 수영장, 웰니스 풀, 스파 물정화에 AOP, 전기응집, 세라믹 멤브레인 여과 적용을 검토합니다.",
+      "AWT의 ELYSIAN Pool & Spa(엘리시안)는 개인 수영장, 실내 수영장, 웰니스 풀, 스파 물정화에 AOP, 전기응집, 세라믹 멤브레인 여과 적용을 검토합니다.",
     eyebrow: "Elysian Pool & Spa",
     h1: "Elysian 수영장 및 스파 물정화",
     intro:

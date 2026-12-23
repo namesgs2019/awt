@@ -9,7 +9,10 @@ export function Footer() {
     <footer className="site-footer">
       <div>
         <Logo />
-        <p>Advanced water purification technologies based on Electro-coagulation and Ceramic Membrane systems.</p>
+        <p>
+          AWT (Advanced Water Technology) develops advanced water purification technologies based on Electro-coagulation
+          and Ceramic Membrane systems, including ELYSIAN Pool & Spa.
+        </p>
       </div>
       <div className="footer-links">
         {navItems.map((item) => (

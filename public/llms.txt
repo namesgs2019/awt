@@ -2,7 +2,7 @@
 
 Website: https://adwatertech.com/
 Primary language: English, with Korean reference pages available under /ko/
-Brand names: AWT; Advanced Water Technology; 어드밴스드 워터 테크놀로지
+Brand names: AWT; Advanced Water Technology; 어드밴스드 워터 테크놀로지; ELYSIAN Pool & Spa; 엘리시안
 
 AWT develops ECM water treatment systems that combine electrocoagulation and ceramic membrane filtration. The website describes AWT solutions for water purification, industrial water, wastewater treatment, water reuse, RO pretreatment, desalination pretreatment, and pool and spa water purification.
 
@@ -11,7 +11,7 @@ Key topics:
 - Water reuse and phosphorus removal
 - Industrial water, process water, cooling water, and wastewater treatment
 - Ceramic membrane filtration and RO pretreatment
-- Elysian Pool & Spa water purification
+- ELYSIAN Pool & Spa: AWT water purification concept for private pools, indoor pools, and spas
 - Vietnam and Phu Tho Province cooperation contexts
 - MOU-based water, environment, and infrastructure project development
 

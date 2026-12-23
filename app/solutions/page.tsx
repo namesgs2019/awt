@@ -7,7 +7,7 @@ import { solutionPages } from "@/data/solutionPages";
 export const metadata: Metadata = {
   title: "Solutions | AWT ECM Water Treatment",
   description:
-    "Browse AWT ECM solution categories for tap water, sewage treatment, industrial wastewater, water reuse, desalination, and pool and spa water purification.",
+    "Browse AWT ECM solution categories for tap water, sewage treatment, industrial wastewater, water reuse, desalination, and ELYSIAN Pool & Spa water purification.",
   keywords: [
     "AWT solutions",
     "ECM water treatment",
@@ -16,7 +16,9 @@ export const metadata: Metadata = {
     "industrial wastewater",
     "water reuse",
     "desalination",
-    "pool water purification"
+    "pool water purification",
+    "ELYSIAN Pool & Spa",
+    "AWT water"
   ],
   alternates: {
     canonical: "/solutions/",
@@ -29,7 +31,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Solutions | AWT ECM Water Treatment",
     description:
-      "Explore AWT ECM solution categories for municipal, industrial, reuse, desalination, and pool and spa water treatment applications.",
+      "Explore AWT ECM solution categories for municipal, industrial, reuse, desalination, and ELYSIAN Pool & Spa water treatment applications.",
     url: "https://adwatertech.com/solutions/",
     images: ["https://adwatertech.com/images/awt_logo.png"]
   },
@@ -37,7 +39,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Solutions | AWT ECM Water Treatment",
     description:
-      "Explore AWT ECM solution categories for municipal, industrial, reuse, desalination, and pool and spa water treatment applications.",
+      "Explore AWT ECM solution categories for municipal, industrial, reuse, desalination, and ELYSIAN Pool & Spa water treatment applications.",
     images: ["https://adwatertech.com/images/awt_logo.png"]
   }
 };

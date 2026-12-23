@@ -5,9 +5,21 @@ import { Footer } from "@/components/Footer";
 import { GoogleAnalytics } from "@/components/GoogleAnalytics";
 
 export const metadata: Metadata = {
-  title: "AWT | ECM Water Treatment & Water Reuse Technology",
+  title: "AWT | Advanced Water Technology for Water Treatment & Reuse",
   description:
-    "AWT (Advanced Water Technology) develops ECM water treatment systems for industrial water, wastewater, water reuse, RO pretreatment, pools, spas, and MOU-based cooperation in markets including Vietnam and Phu Tho Province.",
+    "AWT (Advanced Water Technology) develops ECM water treatment systems for industrial water, wastewater, and water reuse, plus ELYSIAN Pool & Spa water purification.",
+  keywords: [
+    "AWT",
+    "AWT water",
+    "Advanced Water Technology",
+    "water treatment",
+    "water purification",
+    "water reuse",
+    "wastewater treatment",
+    "ECM water treatment",
+    "ELYSIAN Pool & Spa",
+    "ELYSIAN pool water purification"
+  ],
   metadataBase: new URL("https://adwatertech.com"),
   alternates: {
     canonical: "/",
@@ -23,9 +35,9 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: "website",
-    title: "AWT | ECM Water Treatment & Water Reuse Technology",
+    title: "AWT | Advanced Water Technology for Water Treatment & Reuse",
     description:
-      "AWT develops ECM water treatment systems for industrial water, wastewater, water reuse, RO pretreatment, pools, spas, and MOU-based cooperation in markets including Vietnam and Phu Tho Province.",
+      "AWT (Advanced Water Technology) develops ECM water treatment systems for industrial water, wastewater, and water reuse, plus ELYSIAN Pool & Spa water purification.",
     url: "https://adwatertech.com",
     siteName: "AWT | Advanced Water Technology",
     images: [
@@ -39,9 +51,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "AWT | Advanced Water Technology",
+    title: "AWT | Advanced Water Technology for Water Treatment & Reuse",
     description:
-      "AWT develops ECM water treatment systems for industrial water, wastewater, water reuse, RO pretreatment, pools, spas, and MOU-based cooperation in markets including Vietnam and Phu Tho Province.",
+      "AWT (Advanced Water Technology) develops ECM water treatment systems for industrial water, wastewater, and water reuse, plus ELYSIAN Pool & Spa water purification.",
     images: ["https://adwatertech.com/images/awt_logo.png"]
   }
 };
@@ -55,7 +67,7 @@ const organizationJsonLd = {
   url: "https://adwatertech.com",
   logo: "https://adwatertech.com/images/awt_logo.png",
   description:
-    "AWT (Advanced Water Technology) develops ECM-based water treatment systems that combine electrocoagulation and ceramic membrane filtration for water purification, industrial water, wastewater treatment, water reuse, desalination pretreatment, pool and spa applications, and MOU-based cooperation in Vietnam and Phu Tho Province.",
+    "AWT (Advanced Water Technology) develops ECM-based water treatment systems that combine electrocoagulation and ceramic membrane filtration for water purification, industrial water, wastewater treatment, water reuse, desalination pretreatment, ELYSIAN Pool & Spa water purification, and MOU-based cooperation in Vietnam and Phu Tho Province.",
   knowsAbout: [
     "ECM water treatment",
     "Electrocoagulation",
@@ -64,6 +76,9 @@ const organizationJsonLd = {
     "Industrial wastewater treatment",
     "Water reuse",
     "RO pretreatment",
+    "Water treatment",
+    "Water purification",
+    "ELYSIAN Pool & Spa",
     "Pool and spa water treatment",
     "Vietnam water cooperation",
     "Phu Tho Province water infrastructure",

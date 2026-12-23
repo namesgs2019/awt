@@ -4,15 +4,19 @@ import { ElysianPoolCards } from "@/components/ElysianPoolCards";
 import { SectionTitle } from "@/components/SectionTitle";
 
 export const metadata: Metadata = {
-  title: "Elysian Pool & Spa Water Purification | AWT",
+  title: "ELYSIAN Pool & Spa Water Purification | AWT",
   description:
-    "Elysian combines advanced oxidation, electrocoagulation, and ceramic membrane filtration concepts for private pool, indoor pool, resort, wellness, and spa water purification.",
+    "ELYSIAN Pool & Spa by AWT is a water purification concept for private pools, indoor pools, and spas, combining AOP, electrocoagulation, and ceramic membranes.",
   keywords: [
     "pool water purification",
     "spa water treatment",
     "private pool water treatment",
     "indoor pool water treatment",
-    "Elysian Pool & Spa",
+    "ELYSIAN Pool & Spa",
+    "ELYSIAN pool",
+    "ELYSIAN spa",
+    "AWT ELYSIAN",
+    "pool and spa water",
     "electrocoagulation",
     "ceramic membrane filtration",
     "closed-loop water recirculation",
@@ -28,17 +32,17 @@ export const metadata: Metadata = {
     }
   },
   openGraph: {
-    title: "Elysian Pool & Spa Water Purification | AWT",
+    title: "ELYSIAN Pool & Spa Water Purification | AWT",
     description:
-      "Elysian combines advanced oxidation, electrocoagulation, and ceramic membrane filtration concepts for private pool, indoor pool, resort, wellness, and spa water purification.",
+      "ELYSIAN Pool & Spa by AWT is a water purification concept for private pools, indoor pools, and spas, combining AOP, electrocoagulation, and ceramic membranes.",
     url: "https://adwatertech.com/solutions/pool-spa/",
     images: ["https://adwatertech.com/images/awt_logo.png"]
   },
   twitter: {
     card: "summary_large_image",
-    title: "Elysian Pool & Spa Water Purification | AWT",
+    title: "ELYSIAN Pool & Spa Water Purification | AWT",
     description:
-      "Elysian combines advanced oxidation, electrocoagulation, and ceramic membrane filtration concepts for private pool, indoor pool, resort, wellness, and spa water purification.",
+      "ELYSIAN Pool & Spa by AWT is a water purification concept for private pools, indoor pools, and spas, combining AOP, electrocoagulation, and ceramic membranes.",
     images: ["https://adwatertech.com/images/awt_logo.png"]
   }
 };
@@ -238,7 +242,7 @@ export default function PoolSpaPage() {
         <p>Solutions</p>
         <h1>Elysian Pool & Spa</h1>
         <p>
-          Elysian Pool & Spa applies advanced oxidation, electro-coagulation, and ceramic membrane filtration concepts
+          ELYSIAN Pool & Spa by AWT applies advanced oxidation, electro-coagulation, and ceramic membrane filtration concepts
           to private residences, indoor facilities, wellness pools, and spa water purification. Site-specific water
           testing and local regulation review are recommended before application.
         </p>

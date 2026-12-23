@@ -3,23 +3,32 @@ import { BloggerJournalList } from "@/components/BloggerJournalList";
 import { FALLBACK_ERROR_MESSAGE, getBloggerPosts } from "@/lib/blogger";
 
 export const metadata: Metadata = {
-  title: "Journal | AWT Insights",
-  description: "Latest technical articles and research from AWT on water treatment, ECM technology, water reuse, and ceramic membrane solutions.",
+  title: "AWT Journal | Water Treatment & Water Reuse Insights",
+  description: "AWT Journal: technical articles on water treatment, water reuse, desalination, ECM technology, and ELYSIAN Pool & Spa water purification.",
+  keywords: [
+    "AWT Journal",
+    "AWT",
+    "Advanced Water Technology",
+    "water treatment articles",
+    "water reuse",
+    "desalination",
+    "ELYSIAN Pool & Spa"
+  ],
   alternates: {
     canonical: "/insights/journal/"
   },
   openGraph: {
-    title: "Journal | AWT Insights",
+    title: "AWT Journal | Water Treatment & Water Reuse Insights",
     description:
-      "Latest technical articles and research from AWT on water treatment, ECM technology, water reuse, and ceramic membrane solutions.",
+      "AWT Journal: technical articles on water treatment, water reuse, desalination, ECM technology, and ELYSIAN Pool & Spa water purification.",
     url: "https://adwatertech.com/insights/journal/",
     images: ["https://adwatertech.com/images/awt_logo.png"]
   },
   twitter: {
     card: "summary_large_image",
-    title: "Journal | AWT Insights",
+    title: "AWT Journal | Water Treatment & Water Reuse Insights",
     description:
-      "Latest technical articles and research from AWT on water treatment, ECM technology, water reuse, and ceramic membrane solutions.",
+      "AWT Journal: technical articles on water treatment, water reuse, desalination, ECM technology, and ELYSIAN Pool & Spa water purification.",
     images: ["https://adwatertech.com/images/awt_logo.png"]
   }
 };

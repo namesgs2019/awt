@@ -92,7 +92,7 @@ export function HomePageClient() {
       </section>
 
       <section className="band soft">
-        <SectionTitle eyebrow="Solutions" title={home.solutionsTitle} description="Five application categories organize AWT's ECM systems by water infrastructure need." />
+        <SectionTitle eyebrow="Solutions" title={home.solutionsTitle} description="Five application categories organize AWT's ECM systems by water infrastructure need, alongside ELYSIAN Pool & Spa water purification." />
         <div className="grid five v2-card-grid">
           {solutions.map((solution) => (
             <Link className="v2-summary-card" href={`/solutions/${solution.title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}`} key={solution.title}>
