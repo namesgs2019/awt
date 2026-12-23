@@ -104,7 +104,7 @@ export default async function NewsDetailPage({
     <>
       <section className="page-hero insights-list-hero hero-bg-insights">
         <p>Insights</p>
-        <h1>News</h1>
+        <div className="page-hero-title">News</div>
         <p>Latest news, announcements, and project updates from AWT.</p>
       </section>
 
@@ -116,7 +116,7 @@ export default async function NewsDetailPage({
           </div>
 
           <div className="blogger-title-row">
-            <h2 className="blogger-detail-title">{post.displayTitle}</h2>
+            <h1 className="blogger-detail-title">{post.displayTitle}</h1>
             <ShareMenu title={post.displayTitle} />
           </div>
 

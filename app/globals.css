@@ -975,6 +975,7 @@ h1 {
 }
 
 .blogger-detail-title {
+  max-width: none;
   margin: 0 0 28px;
   color: var(--ink);
   font-size: clamp(28px, 4vw, 42px);
@@ -1131,6 +1132,40 @@ h1 {
   color: var(--blue);
   font-weight: 800;
   overflow-wrap: anywhere;
+}
+
+.related-solutions {
+  margin-top: 34px;
+  padding: 24px;
+  border: 1px solid rgba(7, 94, 168, 0.14);
+  border-radius: 8px;
+  background: #f6fbff;
+}
+
+.related-solutions h2 {
+  margin: 0 0 16px;
+  color: var(--ink);
+  font-size: 20px;
+}
+
+.related-solutions ul {
+  display: grid;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.related-solutions a {
+  color: var(--blue);
+  font-weight: 800;
+}
+
+.related-solutions p {
+  margin: 4px 0 0;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.6;
 }
 
 .blogger-detail-footer {
@@ -1359,7 +1394,14 @@ h1 {
   border-bottom: 1px solid var(--line);
 }
 
-.page-hero h1 {
+.page-hero-title {
+  max-width: 900px;
+  font-weight: 700;
+  line-height: 1.02;
+}
+
+.page-hero h1,
+.page-hero-title {
   color: var(--ink);
   font-size: clamp(40px, 6vw, 68px);
 }
@@ -1414,39 +1456,39 @@ h1 {
 }
 
 .hero-bg-ecm {
-  background-image: url("/images/hero1_bgimg_ECM%20Technology.png");
+  background-image: url("/images/hero1_bgimg_ECM_Technology.webp");
 }
 
 .hero-bg-solutions {
-  background-image: url("/images/hero2_bgimg_Solutions.png");
+  background-image: url("/images/hero2_bgimg_Solutions.webp");
 }
 
 .hero-bg-projects {
-  background-image: url("/images/hero3_bgimg_Project.png");
+  background-image: url("/images/hero3_bgimg_Project.webp");
 }
 
 .hero-bg-pilots {
-  background-image: url("/images/hero4_bgimg_Pilot.png");
+  background-image: url("/images/hero4_bgimg_Pilot.webp");
 }
 
 .hero-bg-materials {
-  background-image: url("/images/hero5_bgimg_Materials.png");
+  background-image: url("/images/hero5_bgimg_Materials.webp");
 }
 
 .hero-bg-team {
-  background-image: url("/images/hero6_bgimg_Team.png");
+  background-image: url("/images/hero6_bgimg_Team.webp");
 }
 
 .hero-bg-partnership {
-  background-image: url("/images/hero7_bgimg_Partnership.png");
+  background-image: url("/images/hero7_bgimg_Partnership.webp");
 }
 
 .hero-bg-insights {
-  background-image: url("/images/hero8_bgimg_Insights.png");
+  background-image: url("/images/hero8_bgimg_Insights.webp");
 }
 
 .hero-bg-contact {
-  background-image: url("/images/hero9_bgimg_Contact.png");
+  background-image: url("/images/hero9_bgimg_Contact.webp");
 }
 
 .hero-bg-ecm h1,
@@ -1457,6 +1499,7 @@ h1 {
 .hero-bg-team h1,
 .hero-bg-partnership h1,
 .hero-bg-insights h1,
+.hero-bg-insights .page-hero-title,
 .hero-bg-contact h1 {
   color: #ffffff;
   text-shadow: 0 18px 42px rgba(0, 0, 0, 0.28);
@@ -3862,7 +3905,8 @@ textarea {
   }
 
   h1,
-  .page-hero h1 {
+  .page-hero h1,
+  .page-hero-title {
     font-size: 40px;
   }
 

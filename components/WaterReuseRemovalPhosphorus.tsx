@@ -51,7 +51,7 @@ export function WaterReuseProcessVisuals() {
         <ScrollableImageBoard
           title="Chemical dosing, residual ions, and sludge burden"
           label="Conventional limitations"
-          src="/images/solutions/conventional-phosphorus-limitations.png"
+          src="/images/solutions/conventional-phosphorus-limitations.webp"
           alt="Conventional phosphorus-removal limitations board showing activated sludge process, phosphorus removal process, chemical input, residual ions, and excessive sludge generation"
         />
       </div>
@@ -63,7 +63,7 @@ export function WaterReuseProcessVisuals() {
         <ScrollableImageBoard
           title="AWT Optimized Water Reuse Process"
           label="ECM + ceramic membrane"
-          src="/images/solutions/awt-optimized-water-reuse-process.png"
+          src="/images/solutions/awt-optimized-water-reuse-process.webp"
           alt="AWT optimized water reuse process board showing activated sludge, electro-coagulation and ceramic membrane filtration, optimized water reuse, and minimum sludge discharge"
         />
       </div>

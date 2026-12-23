@@ -52,12 +52,12 @@ const ecmSections = [
 
 const visualEvidence = [
   {
-    src: "/images/ecm-process-diagram.png",
+    src: "/images/ecm-process-diagram.webp",
     alt: "ECM process illustration showing pollutants, agglomeration, and separation",
     title: "ECM Process Concept"
   },
   {
-    src: "/images/ecm-lab-result.png",
+    src: "/images/ecm-lab-result.webp",
     alt: "Lab test comparison of wastewater, electrolyzed water, and ultrafiltrated water",
     title: "Lab Test Result"
   }

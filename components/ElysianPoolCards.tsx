@@ -22,8 +22,8 @@ type ElysianCard = {
 
 const elysianCards: ElysianCard[] = [
   {
-    image: "/images/solutions/elysian1.png",
-    modalImage: "/images/solutions/elysian1_big.png",
+    image: "/images/solutions/elysian1.webp",
+    modalImage: "/images/solutions/elysian1_big.webp",
     alt: "Elysian reduced chemical-dosing private pool water purification concept",
     partLabel: "ELYSIAN · PART 1 OF 4",
     title: "Open Your Eyes Underwater. Feel Nothing But Water.",
@@ -40,8 +40,8 @@ const elysianCards: ElysianCard[] = [
     note: "Concept visualization - AI-generated image, not an actual installed system."
   },
   {
-    image: "/images/solutions/elysian2.png",
-    modalImage: "/images/solutions/elysian2_big.png",
+    image: "/images/solutions/elysian2.webp",
+    modalImage: "/images/solutions/elysian2_big.webp",
     alt: "Elysian residential indoor and outdoor luxury lifestyle pool concept",
     partLabel: "ELYSIAN · PART 2 OF 4",
     title: "Residential Indoor Pool / Luxury Lifestyle Pool",
@@ -58,8 +58,8 @@ const elysianCards: ElysianCard[] = [
     note: "Concept visualization - AI-generated images, not actual installed systems."
   },
   {
-    image: "/images/solutions/elysian3.png",
-    modalImage: "/images/solutions/elysian3_big.png",
+    image: "/images/solutions/elysian3.webp",
+    modalImage: "/images/solutions/elysian3_big.webp",
     alt: "Elysian AOP electro-coagulation and ceramic membrane closed-loop process concept",
     partLabel: "ELYSIAN · PART 3 OF 4",
     title: "How Elysian Works - Three Core Stages",
@@ -93,8 +93,8 @@ const elysianCards: ElysianCard[] = [
     ]
   },
   {
-    image: "/images/solutions/elysian4.png",
-    modalImage: "/images/solutions/elysian4_big.png",
+    image: "/images/solutions/elysian4.webp",
+    modalImage: "/images/solutions/elysian4_big.webp",
     alt: "Elysian private pool ownership chemical-dosing-free water concept",
     partLabel: "ELYSIAN · PART 4 OF 4",
     title: "Why Private Ownership Changes Everything",

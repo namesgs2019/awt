@@ -68,21 +68,21 @@ const heroTags = [
 
 const processSteps: { image: string; alt: string; title: string; description: string }[] = [
   {
-    image: "/images/solutions/Related_CWR.png",
+    image: "/images/solutions/Related_CWR.webp",
     alt: "Advanced oxidation process stage illustration for Elysian pool water treatment",
     title: "AOP (Advanced Oxidation Process)",
     description:
       "Initiates oxidative reactions that break down fine organic contaminants before closed-loop water reaches the electro-coagulation stage."
   },
   {
-    image: "/images/solutions/Related_EC.png",
+    image: "/images/solutions/Related_EC.webp",
     alt: "Electro-coagulation stage illustration for Elysian pool water treatment",
     title: "Electro-Coagulation (EC)",
     description:
       "Low-voltage electrical impulses aggregate suspended contaminants while reducing reliance on conventional chemical dosing."
   },
   {
-    image: "/images/solutions/Related_CMF.png",
+    image: "/images/solutions/Related_CMF.webp",
     alt: "Ceramic membrane filtration stage illustration for Elysian pool water treatment",
     title: "EM / Ceramic Membrane",
     description:

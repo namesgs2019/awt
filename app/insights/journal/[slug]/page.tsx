@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { RelatedSolutions } from "@/components/RelatedSolutions";
 import { ShareMenu } from "@/components/ShareMenu";
 import { getInsightSummary } from "@/data/insightSummaries";
 import { FALLBACK_ERROR_MESSAGE, formatBloggerDate, getBloggerPostBySlug, getBloggerPosts } from "@/lib/blogger";
@@ -75,7 +76,7 @@ export default async function JournalDetailPage({ params }: JournalDetailPagePro
       />
       <section className="page-hero insights-list-hero hero-bg-insights">
         <p>Insights</p>
-        <h1>Journal</h1>
+        <div className="page-hero-title">Journal</div>
         <p>Latest technical articles and research from AWT.</p>
       </section>
 
@@ -87,7 +88,7 @@ export default async function JournalDetailPage({ params }: JournalDetailPagePro
           </div>
 
           <div className="blogger-title-row">
-            <h2 className="blogger-detail-title">{post.displayTitle}</h2>
+            <h1 className="blogger-detail-title">{post.displayTitle}</h1>
             <ShareMenu title={post.displayTitle} />
           </div>
 
@@ -97,6 +98,8 @@ export default async function JournalDetailPage({ params }: JournalDetailPagePro
             className="blogger-content"
             dangerouslySetInnerHTML={{ __html: addImageAlt(post.content, post.displayTitle) }}
           />
+
+          <RelatedSolutions displayTitle={post.displayTitle} />
 
           <div className="blogger-detail-footer">
             <Link href="/insights/journal">Back to Journal</Link>

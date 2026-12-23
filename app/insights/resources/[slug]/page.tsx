@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { RelatedSolutions } from "@/components/RelatedSolutions";
 import { ShareMenu } from "@/components/ShareMenu";
 import { getInsightSummary } from "@/data/insightSummaries";
 import { formatBloggerDate, getBloggerResourceBySlug, getBloggerResourcePosts, RESOURCES_FALLBACK_MESSAGE } from "@/lib/blogger";
@@ -75,7 +76,7 @@ export default async function ResourceDetailPage({ params }: ResourceDetailPageP
       />
       <section className="page-hero insights-list-hero hero-bg-insights">
         <p>Insights</p>
-        <h1>Resources</h1>
+        <div className="page-hero-title">Resources</div>
         <p>Technical materials and useful resources from AWT.</p>
       </section>
 
@@ -87,7 +88,7 @@ export default async function ResourceDetailPage({ params }: ResourceDetailPageP
           </div>
 
           <div className="blogger-title-row">
-            <h2 className="blogger-detail-title">{post.displayTitle}</h2>
+            <h1 className="blogger-detail-title">{post.displayTitle}</h1>
             <ShareMenu title={post.displayTitle} />
           </div>
 
@@ -110,6 +111,8 @@ export default async function ResourceDetailPage({ params }: ResourceDetailPageP
               </div>
             </div>
           ) : null}
+
+          <RelatedSolutions displayTitle={post.displayTitle} />
 
           <div className="blogger-detail-footer">
             <Link href="/insights/resources">Back to Resources</Link>

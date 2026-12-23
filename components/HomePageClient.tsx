@@ -41,7 +41,7 @@ export function HomePageClient() {
   return (
     <>
       <section className="hero v2-hero">
-        <Image src={assetPath("/images/awt-hero-water-technology.png")} alt="Advanced water treatment facility" fill priority />
+        <Image src={assetPath("/images/awt-hero-water-technology.webp")} alt="Advanced water treatment facility" fill priority />
         <div className="hero-overlay" />
         <div className="hero-content">
           <h1 className="sr-only">Advanced Water Technology Powered by ECM Water Treatment</h1>
