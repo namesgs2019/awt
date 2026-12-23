@@ -2,7 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ShareMenu } from "@/components/ShareMenu";
+import { getInsightSummary } from "@/data/insightSummaries";
 import { formatBloggerDate, getBloggerResourceBySlug, getBloggerResourcePosts, RESOURCES_FALLBACK_MESSAGE } from "@/lib/blogger";
+import { addImageAlt, buildInsightJsonLd, buildInsightMetadata } from "@/lib/insightSeo";
 
 type ResourceDetailPageProps = {
   params: {
@@ -32,18 +34,7 @@ export async function generateMetadata({ params }: ResourceDetailPageProps): Pro
     };
   }
 
-  return {
-    title: `${post.displayTitle} | AWT Resources`,
-    description: post.excerpt,
-    alternates: {
-      canonical: `/insights/resources/${post.slug}`
-    },
-    openGraph: {
-      title: `${post.displayTitle} | AWT Resources`,
-      description: post.excerpt,
-      images: post.thumbnail ? [post.thumbnail] : undefined
-    }
-  };
+  return buildInsightMetadata(post, "resources");
 }
 
 export default async function ResourceDetailPage({ params }: ResourceDetailPageProps) {
@@ -74,8 +65,14 @@ export default async function ResourceDetailPage({ params }: ResourceDetailPageP
     notFound();
   }
 
+  const summary = getInsightSummary(post.displayTitle)?.summary;
+
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: buildInsightJsonLd(post, "resources") }}
+      />
       <section className="page-hero insights-list-hero hero-bg-insights">
         <p>Insights</p>
         <h1>Resources</h1>
@@ -94,9 +91,11 @@ export default async function ResourceDetailPage({ params }: ResourceDetailPageP
             <ShareMenu title={post.displayTitle} />
           </div>
 
+          {summary ? <p className="blogger-detail-summary">{summary}</p> : null}
+
           <div
             className="blogger-content"
-            dangerouslySetInnerHTML={{ __html: post.content }}
+            dangerouslySetInnerHTML={{ __html: addImageAlt(post.content, post.displayTitle) }}
           />
 
           {post.downloadLinks.length > 0 ? (

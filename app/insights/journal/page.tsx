@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { BloggerJournalList } from "@/components/BloggerJournalList";
+import { getInsightSummary } from "@/data/insightSummaries";
 import { FALLBACK_ERROR_MESSAGE, getBloggerPosts } from "@/lib/blogger";
 
 export const metadata: Metadata = {
@@ -39,7 +40,7 @@ export default async function JournalPage() {
     id,
     slug,
     displayTitle,
-    excerpt,
+    excerpt: getInsightSummary(displayTitle)?.summary || excerpt,
     published,
     labels,
     thumbnail

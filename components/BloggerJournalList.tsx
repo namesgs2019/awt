@@ -36,7 +36,6 @@ export function BloggerJournalList({ posts }: { posts: JournalListPost[] }) {
     () => posts.filter((post) => matchesQuery(post, activeQuery)),
     [activeQuery, posts]
   );
-  const displayedPosts = filteredPosts.slice(0, visibleCount);
   const hasMorePosts = visibleCount < filteredPosts.length;
 
   function handleSearch(event: FormEvent<HTMLFormElement>) {
@@ -66,11 +65,16 @@ export function BloggerJournalList({ posts }: { posts: JournalListPost[] }) {
       {filteredPosts.length === 0 ? <p className="insights-state">No journal posts found.</p> : null}
 
       <div className="insights-list">
-        {displayedPosts.map((post) => (
-          <article className="insight-card blogger-journal-card" key={post.id}>
+        {/* Every post stays in the HTML so search engines can follow the links; MORE only reveals them. */}
+        {filteredPosts.map((post, index) => (
+          <article
+            className="insight-card blogger-journal-card"
+            key={post.id}
+            style={index < visibleCount ? undefined : { display: "none" }}
+          >
             <Link className="insight-card-main" href={`/insights/journal/${post.slug}/`}>
               {post.thumbnail ? (
-                <img src={post.thumbnail} alt="" />
+                <img src={post.thumbnail} alt="" loading={index < POSTS_PER_PAGE ? undefined : "lazy"} />
               ) : (
                 <span className="insight-card-placeholder" aria-hidden="true">AWT</span>
               )}

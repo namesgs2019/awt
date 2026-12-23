@@ -22,5 +22,7 @@ Important sections:
 - Projects: global and domestic project pipeline
 - Partnership: investor, EPC, municipal, government, and licensing cooperation
 - Insights: journal, news, and resources
+  - Journal (https://adwatertech.com/insights/journal/): includes the Arctic Special Edition A-01 to A-10, personal and non-commercial policy briefs by Lazarus Kim on Arctic wastewater, drinking water, ship sewage, and mine water
+  - Resources (https://adwatertech.com/insights/resources/): AWT Perspective Series; #57 to #66 cover water in battery, solar panel, plastic and textile recycling, phosphorus recovery, and sustainable finance
 
 The website should be interpreted as company and technical information. Project, pilot, and partnership descriptions should be read in their stated context and not treated as regulatory, legal, or investment advice.

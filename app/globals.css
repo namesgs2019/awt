@@ -993,6 +993,13 @@ h1 {
   margin-bottom: 0;
 }
 
+.blogger-detail-summary {
+  margin: 0 0 28px;
+  color: var(--muted);
+  font-size: 18px;
+  line-height: 1.75;
+}
+
 .share-menu {
   position: relative;
   flex: 0 0 auto;

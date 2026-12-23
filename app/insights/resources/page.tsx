@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { BloggerResourcesList } from "@/components/BloggerResourcesList";
+import { getInsightSummary } from "@/data/insightSummaries";
 import { getBloggerResourcePosts, RESOURCES_FALLBACK_MESSAGE } from "@/lib/blogger";
 
 export const metadata: Metadata = {
@@ -39,7 +40,7 @@ export default async function ResourcesPage() {
     id,
     slug,
     displayTitle,
-    excerpt,
+    excerpt: getInsightSummary(displayTitle)?.summary || excerpt,
     published,
     labels,
     thumbnail,

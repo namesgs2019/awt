@@ -2,7 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ShareMenu } from "@/components/ShareMenu";
+import { getInsightSummary } from "@/data/insightSummaries";
 import { FALLBACK_ERROR_MESSAGE, formatBloggerDate, getBloggerPostBySlug, getBloggerPosts } from "@/lib/blogger";
+import { addImageAlt, buildInsightJsonLd, buildInsightMetadata } from "@/lib/insightSeo";
 
 type JournalDetailPageProps = {
   params: {
@@ -32,18 +34,7 @@ export async function generateMetadata({ params }: JournalDetailPageProps): Prom
     };
   }
 
-  return {
-    title: `${post.displayTitle} | AWT Journal`,
-    description: post.excerpt,
-    alternates: {
-      canonical: `/insights/journal/${post.slug}`
-    },
-    openGraph: {
-      title: `${post.displayTitle} | AWT Journal`,
-      description: post.excerpt,
-      images: post.thumbnail ? [post.thumbnail] : undefined
-    }
-  };
+  return buildInsightMetadata(post, "journal");
 }
 
 export default async function JournalDetailPage({ params }: JournalDetailPageProps) {
@@ -74,8 +65,14 @@ export default async function JournalDetailPage({ params }: JournalDetailPagePro
     notFound();
   }
 
+  const summary = getInsightSummary(post.displayTitle)?.summary;
+
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: buildInsightJsonLd(post, "journal") }}
+      />
       <section className="page-hero insights-list-hero hero-bg-insights">
         <p>Insights</p>
         <h1>Journal</h1>
@@ -94,9 +91,11 @@ export default async function JournalDetailPage({ params }: JournalDetailPagePro
             <ShareMenu title={post.displayTitle} />
           </div>
 
+          {summary ? <p className="blogger-detail-summary">{summary}</p> : null}
+
           <div
             className="blogger-content"
-            dangerouslySetInnerHTML={{ __html: post.content }}
+            dangerouslySetInnerHTML={{ __html: addImageAlt(post.content, post.displayTitle) }}
           />
 
           <div className="blogger-detail-footer">

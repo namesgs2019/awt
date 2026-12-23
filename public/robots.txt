@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://adwatertech.com/sitemap.xml
+Sitemap: https://adwatertech.com/insights/sitemap.xml
