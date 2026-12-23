@@ -699,6 +699,56 @@ h1 {
   color: var(--ink);
 }
 
+.insights-hub-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+  gap: 20px;
+}
+
+.insights-hub-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.insights-hub-card h2,
+.insights-hub-card h3 {
+  margin: 0 0 10px;
+  color: var(--ink);
+  font-size: 22px;
+}
+
+.insights-hub-card ul {
+  display: grid;
+  gap: 14px;
+  margin: 6px 0 20px;
+  padding: 0;
+  list-style: none;
+}
+
+.insights-hub-card li a {
+  color: var(--ink);
+  font-weight: 700;
+  line-height: 1.45;
+  text-decoration: none;
+}
+
+.insights-hub-card li a:hover {
+  color: var(--blue);
+}
+
+.insights-hub-card li span {
+  display: block;
+  margin-top: 2px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.insights-hub-all {
+  margin-top: auto;
+  color: var(--blue);
+  font-weight: 800;
+}
+
 .insights-browser {
   width: min(860px, 100%);
   margin: 0 auto;

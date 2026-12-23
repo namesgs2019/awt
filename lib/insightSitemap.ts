@@ -8,12 +8,14 @@ function lastModified(post: NormalizedBloggerPost) {
   return post.updated || post.published || undefined;
 }
 
-function sectionEntries(section: string, posts: NormalizedBloggerPost[]): MetadataRoute.Sitemap {
-  const newest = posts.map(lastModified).filter((date): date is string => Boolean(date));
-  newest.sort((a, b) => new Date(b).getTime() - new Date(a).getTime());
+function newestDate(posts: NormalizedBloggerPost[]) {
+  const dates = posts.map(lastModified).filter((date): date is string => Boolean(date));
+  return dates.sort((a, b) => new Date(b).getTime() - new Date(a).getTime())[0];
+}
 
+function sectionEntries(section: string, posts: NormalizedBloggerPost[]): MetadataRoute.Sitemap {
   return [
-    { url: `${INSIGHTS_URL}/${section}/`, lastModified: newest[0] },
+    { url: `${INSIGHTS_URL}/${section}/`, lastModified: newestDate(posts) },
     ...posts.map((post) => ({
       url: `${INSIGHTS_URL}/${section}/${post.slug}/`,
       lastModified: lastModified(post)
@@ -30,6 +32,7 @@ export async function getInsightSitemapEntries(): Promise<MetadataRoute.Sitemap>
   ]);
 
   return [
+    { url: `${INSIGHTS_URL}/`, lastModified: newestDate([...journal, ...resources, ...news]) },
     ...sectionEntries("journal", journal),
     ...sectionEntries("resources", resources),
     ...sectionEntries("news", news)
