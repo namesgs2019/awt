@@ -36,7 +36,7 @@ function describe(post: NormalizedBloggerPost, section: InsightSection) {
 export function buildInsightMetadata(post: NormalizedBloggerPost, section: InsightSection): Metadata {
   const seo = getInsightSummary(post.displayTitle);
   const title = seo
-    ? `${seo.topic}: ${headline(post.displayTitle)} | ${sectionLabels[section]}`
+    ? `${seo.topic}: ${seo.title ?? headline(post.displayTitle)} | ${sectionLabels[section]}`
     : `${post.displayTitle} | ${sectionLabels[section]}`;
   const description = describe(post, section);
   const url = insightUrl(section, post.slug);
@@ -68,7 +68,7 @@ export function buildInsightJsonLd(post: NormalizedBloggerPost, section: Insight
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
-    headline: seo ? headline(post.displayTitle) : post.displayTitle,
+    headline: seo ? seo.title ?? headline(post.displayTitle) : post.displayTitle,
     description: describe(post, section),
     url,
     mainEntityOfPage: url,
